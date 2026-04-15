@@ -39,6 +39,7 @@ public class Main {
         Verifier v=new Verifier();
         String code=v.generateCode(10);
         System.out.println(code);
+
     }
 
     public static String getCode(int len)
